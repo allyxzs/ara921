@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+  <rect width="820" height="460" fill="#f4efe2"/>
+  <text x="40" y="44" font-family="Georgia, serif" font-size="24" fill="#243324">Área verde por habitante — cidade de exemplo</text>
+  <text x="40" y="66" font-family="Georgia, serif" font-size="14" fill="#6b725f">ARA 921 Cidades Inteligentes · dados sintéticos de exemplo, sem medição real</text>
+  <text x="138" y="101" text-anchor="end" font-size="15" fill="#2e3b2f">Parque</text>
+  <rect x="150" y="84" width="570.0" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="730.0" y="101" font-size="15" fill="#2e3b2f">61,3 m²/hab</text>
+  <text x="138" y="141" text-anchor="end" font-size="15" fill="#2e3b2f">Alto</text>
+  <rect x="150" y="124" width="213.2" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="373.2" y="141" font-size="15" fill="#2e3b2f">22,9 m²/hab</text>
+  <text x="138" y="181" text-anchor="end" font-size="15" fill="#2e3b2f">Jardim</text>
+  <rect x="150" y="164" width="185.9" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="345.9" y="181" font-size="15" fill="#2e3b2f">20,0 m²/hab</text>
+  <text x="138" y="221" text-anchor="end" font-size="15" fill="#2e3b2f">Universidade</text>
+  <rect x="150" y="204" width="137.2" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="297.2" y="221" font-size="15" fill="#2e3b2f">14,8 m²/hab</text>
+  <text x="138" y="261" text-anchor="end" font-size="15" fill="#2e3b2f">Porto</text>
+  <rect x="150" y="244" width="129.6" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="289.6" y="261" font-size="15" fill="#2e3b2f">13,9 m²/hab</text>
+  <text x="138" y="301" text-anchor="end" font-size="15" fill="#2e3b2f">Centro</text>
+  <rect x="150" y="284" width="46.5" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="206.5" y="301" font-size="15" fill="#2e3b2f">5,0 m²/hab</text>
+  <text x="138" y="341" text-anchor="end" font-size="15" fill="#2e3b2f">Mercado</text>
+  <rect x="150" y="324" width="40.9" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="200.9" y="341" font-size="15" fill="#2e3b2f">4,4 m²/hab</text>
+  <text x="138" y="381" text-anchor="end" font-size="15" fill="#2e3b2f">Estação</text>
+  <rect x="150" y="364" width="32.5" height="24" rx="3" fill="#4c7a4f"/>
+  <text x="192.5" y="381" font-size="15" fill="#2e3b2f">3,5 m²/hab</text>
+  <text x="40" y="442" font-family="Georgia, serif" font-size="13" fill="#6b725f">Fonte: exemplo/bairros.csv (fictício) · verde_m2 ÷ populacao</text>
+</svg>
