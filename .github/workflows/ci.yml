@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara921
+          ./bin/ara921 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: |
+          ./bin/ara921 demo
+          ./bin/ara921 rota porto universidade
+          ./bin/ara921 bairros
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara921 grafico /tmp/ara921-grafico.svg
+          diff assets/grafico.svg /tmp/ara921-grafico.svg
